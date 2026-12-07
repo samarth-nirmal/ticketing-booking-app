@@ -1,0 +1,11 @@
+@tickeeting_booking_app_HostAddress = http://localhost:5012
+
+GET {{tickeeting_booking_app_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{tickeeting_booking_app_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
