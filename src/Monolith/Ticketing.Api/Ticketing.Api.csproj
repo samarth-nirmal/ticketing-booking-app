@@ -4,7 +4,7 @@
     <TargetFramework>net11.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
-    <RootNamespace>tickeeting_booking_app</RootNamespace>
+    <RootNamespace>Ticketing.Api</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>
